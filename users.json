@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nom": "Dupont",
+    "prenom": "Jean",
+    "age": 32
+  },
+  {
+    "id": 2,
+    "nom": "Martin",
+    "prenom": "Sophie",
+    "age": 28
+  },
+  {
+    "id": 3,
+    "nom": "Durand",
+    "prenom": "Pierre",
+    "age": 45
+  },
+  {
+    "nom": "Majjati",
+    "prenom": "Mohamed Taha",
+    "age": 22,
+    "id": 4
+  },
+  {
+    "nom": "Agouram",
+    "prenom": "Hassan",
+    "age": 20,
+    "id": 5
+  },
+  {
+    "nom": "Makboul",
+    "prenom": "Yassine",
+    "age": 30,
+    "id": 6
+  },
+  {
+    "nom": "Hmaza",
+    "prenom": "Hamza",
+    "age": 24,
+    "id": 7
+  }
+]
